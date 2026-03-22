@@ -1,0 +1,25 @@
+
+body {
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    font-family: Arial, sans-serif;
+}
+
+
+.card {
+    border-radius: 12px;
+}
+
+
+.error {
+    color: red;
+    font-size: 0.9rem;
+}
+
+
+input.success {
+    border: 2px solid green;
+}
+
+input.error-border {
+    border: 2px solid red;
+}
